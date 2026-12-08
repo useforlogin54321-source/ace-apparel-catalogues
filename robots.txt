@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://ace-apparel-catalogues.vercel.app/sitemap.xml
