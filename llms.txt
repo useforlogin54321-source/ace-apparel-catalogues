@@ -1,0 +1,22 @@
+# Ace Apparel Catalogues
+
+> Ace Apparel is a Pune-based uniform company, established in 1991, by The Bombay Hosiery Shop.
+
+## Website
+
+- Homepage: https://ace-apparel-catalogues.vercel.app/
+- Sitemap: https://ace-apparel-catalogues.vercel.app/sitemap.xml
+
+## Catalogue categories
+
+The homepage groups the catalogue into aprons, chef coats, shirts, T-shirts, workwear, service uniforms, and footwear. Individual catalogue pages are available under /catalogues/ and are listed in the sitemap.
+
+## Contact
+
+- WhatsApp / phone: +91 98223 25928
+- Email: aceapparel91@gmail.com
+- Location: Pune, India
+
+## Usage
+
+Use the catalogue pages as the source for product and uniform-category information. Catalogue PDFs are hosted on Google Drive and linked from the website.
